@@ -8,9 +8,9 @@ Host SFTP / FTP server on your phone.
 ![Repo Size](https://img.shields.io/github/repo-size/fksd2420/FTPServer)
 ![Code Size](https://img.shields.io/github/languages/code-size/fksd2420/FTPServer)
 <br/>
-<!-- START_SECTION:update_zone -->Download count: 16
+<!-- START_SECTION:update_zone -->Download count: 17
 ### 🕒 Last Updated
-This README was automatically updated on: 2026-12-01 01:49 PM<!-- END_SECTION:update_zone -->
+This README was automatically updated on: 2026-12-02 08:24 PM<!-- END_SECTION:update_zone -->
 <br/>
 <br/>
 
